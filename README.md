@@ -34,4 +34,4 @@ npm run dev
 
 `npm test` confere a matemática das engrenagens e o roteiro.
 
-Feito com React, TypeScript, Three.js, GSAP e Vite, com ajuda do Claude Code.
+Feito com React, TypeScript, Three.js, GSAP e Vite.
