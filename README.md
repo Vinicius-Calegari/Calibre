@@ -6,6 +6,18 @@ Um relógio mecânico em 3D que se desmonta enquanto você rola a página.
 
 ![Calibre](public/og.jpg)
 
+## Um teste com IA
+
+Fiz esta animação para testar até onde a inteligência artificial ajuda a construir uma experiência 3D interativa. Os conceitos envolvidos:
+
+- **IA generativa e LLM (modelo de linguagem de grande porte):** um modelo que gera código a partir de instruções em linguagem natural.
+- **Engenharia de prompt:** descrever o resultado esperado com clareza, com objetivo, restrições e critério de pronto (por exemplo, "nenhum modelo 3D, imagem ou áudio baixado").
+- **Contexto:** dar ao modelo o que ele precisa saber do projeto, como a estrutura das pastas e a matemática das engrenagens.
+- **Human-in-the-loop:** a IA propõe e uma pessoa avalia, corrige e decide o que fica.
+- **Alucinação:** o modelo pode afirmar ou gerar algo errado com segurança, por isso o resultado precisa ser conferido. Aqui, `npm test` verifica a matemática das engrenagens e o roteiro.
+
+A IA entra no processo de criação. A animação em si roda no navegador com Three.js e GSAP, sem chamar nenhum modelo.
+
 ## O que tem
 
 - Oito capítulos ligados à rolagem: o relógio abre em camadas e a câmera vai até a mola, as rodas, o escape, o balanço e o rotor.
